@@ -1,252 +1,250 @@
 <!doctype html>
-<html lang="ru">
+<html lang="ru" class="no-js">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#f6f5f1">
-  <meta name="description" content="Ильяс Шакиров, VOIDCODE. Дизайн и разработка сайтов, интерфейсов и Telegram-ботов. Пять интерактивных концептов.">
-  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#090e13">
+  <meta name="color-scheme" content="dark">
   <meta name="robots" content="noindex,nofollow">
-  <title>VOIDCODE — Ильяс Шакиров · Дизайн и разработка</title>
-  <link rel="icon" type="image/svg+xml" href="mark.svg">
+  <meta name="referrer" content="no-referrer">
+  <title>VOIDCODE.pro — Digital Gallery · Ильяс Шакиров</title>
+  <meta name="description" content="Пять интерактивных работ Ильяса Шакирова. Дизайн и разработка сайтов, интерфейсов и Telegram-ботов.">
+  <link rel="icon" type="image/svg+xml" href="art/mark.svg">
   <link rel="preload" href="fonts/onest.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css">
-  <link rel="preload" as="image" href="art/rotor.webp" fetchpriority="high">
+  <link rel="preload" href="art/still-0-p.webp" as="image" media="(max-aspect-ratio:13/25)">
+  <link rel="preload" href="art/still-0-s.webp" as="image" media="(min-aspect-ratio:13/25) and (max-aspect-ratio:67/100)">
+  <link rel="preload" href="art/still-0-w.webp" as="image" media="(min-aspect-ratio:67/100) and (max-aspect-ratio:91/50)">
+  <link rel="preload" href="art/still-0-x.webp" as="image" media="(min-aspect-ratio:91/50)">
+  <link rel="stylesheet" href="gallery.css">
+  <script>document.documentElement.className='js'</script>
 </head>
 <body>
-  <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
-    <symbol id="mark" viewBox="0 0 58 48">
-      <path fill="currentColor" d="M0 0h13l18 40-4 8h-6zm18 0h12l10 21-6 13zm24 0h16L36 48h-5z"/>
-    </symbol>
-    <symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></symbol>
-    <symbol id="cross" viewBox="0 0 24 24"><path d="m4 4 16 16M4 20 20 4"/></symbol>
-    <symbol id="plane" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M21.51 3.88c.34-1.2-.72-1.7-1.64-1.32L2.54 9.78c-1.22.5-1.29 1.26-.07 1.64L7 12.83l10.54-6.58c.49-.31.96-.15.56.2l-8.56 7.77-.34 4.55c0 .61.37.87.86.42l2.89-2.65 4.5 3.32c.97.56 1.61.26 1.85-.89z"/></symbol>
-    <symbol id="list" viewBox="0 0 24 24"><path d="M1 5h4M1 12h4M1 19h4M8 5h15M8 12h15M8 19h15"/></symbol>
-    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12H20M13 5l7 7-7 7"/></symbol>
-    <symbol id="ne" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
-    <symbol id="down" viewBox="0 0 24 24"><path d="M12 2v19M3.5 12.5 12 21l8.5-8.5"/></symbol>
+  <svg class="library" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="logo" viewBox="0 0 58 48"><path d="M0 0h13l18 40-4 8h-6zm18 0h12l10 21-6 13zm24 0h16L36 48h-5z"/></symbol>
+    <symbol id="right" viewBox="0 0 24 24"><path d="M3 12h17M13 5l7 7-7 7"/></symbol>
+    <symbol id="out" viewBox="0 0 24 24"><path d="m5 19 14-14M5 5h14v14"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+    <symbol id="grid" viewBox="0 0 20 20"><path d="M1 1h7v7H1zm11 0h7v7h-7zM1 12h7v7H1zm11 0h7v7h-7z"/></symbol>
+    <symbol id="move" viewBox="0 0 40 20"><path d="M1 10h38M7 4l-6 6 6 6m26 0 6-6-6-6"/></symbol>
+    <symbol id="focus" viewBox="0 0 24 24"><path d="M4.5 9V4.5H9m6 0h4.5V9m0 6v4.5H15m-6 0H4.5V15"/><circle cx="12" cy="12" r="2" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="back" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></symbol>
   </svg>
 
-  <a class="skip" href="#hertz">К первой работе</a>
-  <header class="mast">
-    <a class="identity" href="#home" aria-label="Ильяс Шакиров, VOIDCODE, в начало">
-      <svg aria-hidden="true" viewBox="0 0 58 48"><use href="#mark"/></svg>
-      <span>Ильяс Шакиров</span>
-    </a>
-    <nav aria-label="Навигация">
-      <button class="index-open line-link" type="button" aria-haspopup="dialog" aria-controls="index-dialog">Работы<sup>05</sup></button>
-      <a class="about-link line-link" href="#about">Обо мне</a>
-      <a class="telegram" href="https://t.me/winteri9" target="_blank" rel="noopener noreferrer" aria-label="Написать в Telegram Ильясу">Telegram <svg class="icon" aria-hidden="true"><use href="#ne"/></svg></a>
-    </nav>
-  </header>
-  <main id="stage">
-    <section class="intro" id="home" aria-labelledby="name">
-      <div id="machine" aria-hidden="true">
-        <img class="rotor" src="art/rotor.webp" width="1640" height="1640" alt="" fetchpriority="high" draggable="false">
-        <canvas id="gl" hidden></canvas>
-      </div>
-      <h1 id="name" aria-label="VOIDCODE">
-          <span class="sr">VOIDCODE</span>
-          <span class="line"><svg aria-hidden="true" viewBox="0 -2 339 104" fill="currentColor" fill-rule="evenodd"><path d="M0 0H32L53 68L74 0H106L70 100H36Z" transform="translate(0 0)"/><path d="M51 -2C84 -2 102 18 102 50 C102 82 84 102 51 102C18 102 0 82 0 50 C0 18 18 -2 51 -2 ZM51 23C37 23 31 33 31 50C31 67 37 77 51 77C65 77 71 67 71 50C71 33 65 23 51 23Z" transform="translate(97 0)"/><path d="M0 0H31V100H0Z" transform="translate(204 0)"/><path d="M0 0H45C80 0 98 17 98 50C98 83 80 100 45 100H0ZM31 24V76H43C59 76 66 68 66 50C66 32 59 24 43 24Z" transform="translate(241 0)"/></svg></span><span class="line"><svg aria-hidden="true" viewBox="0 -2 398 104" fill="currentColor" fill-rule="evenodd"><path d="M100 42H69C67 30 61 23 51 23C37 23 31 33 31 50C31 67 37 77 51 77C61 77 67 71 69 59H100C98 85 80 102 51 102C18 102 0 82 0 50C0 18 18 -2 51 -2C80 -2 98 15 100 42Z" transform="translate(0 0)"/><path d="M51 -2C84 -2 102 18 102 50 C102 82 84 102 51 102C18 102 0 82 0 50 C0 18 18 -2 51 -2 ZM51 23C37 23 31 33 31 50C31 67 37 77 51 77C65 77 71 67 71 50C71 33 65 23 51 23Z" transform="translate(102 0)"/><path d="M0 0H45C80 0 98 17 98 50C98 83 80 100 45 100H0ZM31 24V76H43C59 76 66 68 66 50C66 32 59 24 43 24Z" transform="translate(209 0)"/><path d="M0 0H85V24H31V38H81V61H31V76H86V100H0Z" transform="translate(312 0)"/></svg></span>
-        </h1>
-      <p class="intro-desc">Проектирую и&nbsp;разрабатываю сайты, интерфейсы и&nbsp;Telegram-ботов.</p>
-      <a id="begin" href="#hertz"><span class="pulse"><svg class="icon" aria-hidden="true"><use href="#down"/></svg><svg class="icon" aria-hidden="true"><use href="#down"/></svg></span>Смотреть работы</a>
-    </section>
+  <a class="skip" href="#hertz">Первая работа</a>
+  <div id="gallery" data-room="0">
+    <div id="world" aria-hidden="true">
+      <div id="still"></div>
+      <canvas id="surface"></canvas>
+      <div class="edges"></div>
+    </div>
 
-    <article class="case hertz" id="hertz" data-name="Hertz Studio" data-url="https://winteri9.github.io/hertz-studio/" aria-labelledby="title-hertz">
-      <div class="feature" aria-hidden="true"><div class="record"><div class="vinyl"><div class="grooves"></div><div class="reflections"></div>
-<div class="label"><span class="record-tag">HERTZ STUDIO</span><span class="signal"></span><b>HERTZ</b><i></i></div></div></div></div>
-      <div class="caption">
-        <p class="case-kind"><span class="mono">01</span><i></i>Студия звукозаписи</p>
-        <h2 id="title-hertz"><span><b>Hertz</b></span> <span><b>Studio</b></span></h2>
-        <div class="info">
-          <p class="desc"><span class="premise" data-gesture="Поверните пластинку. В&nbsp;демо можно загрузить свой трек и&nbsp;увидеть его частотный спектр.">В&nbsp;демо можно загрузить свой аудиофайл, увидеть частотный спектр и&nbsp;рассчитать стоимость записи.</span><span class="detail" aria-hidden="true">Калькулятор студии учитывает услугу и&nbsp;время. Шесть часов сведения обойдутся в&nbsp;21&#8239;000&nbsp;₽.</span></p>
-          
-        </div>
-        <div class="links">
-          <button class="view" type="button" data-demo="hertz" aria-label="Открыть демо Hertz Studio" aria-haspopup="dialog"><span>Открыть демо</span><svg class="icon" aria-hidden="true"><use href="#expand"/></svg></button>
-          <button type="button" class="jump line-link" data-demo="hertz" data-seek="pricing" aria-haspopup="dialog">Рассчитать сессию <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
-          <a class="original" href="https://winteri9.github.io/hertz-studio/" target="_blank" rel="noopener noreferrer" hidden>Оригинал сайта <svg class="icon" aria-hidden="true"><use href="#ne"/></svg></a>
-        </div>
-      </div>
-      <button class="preview-target" type="button" data-demo="hertz" tabindex="-1" aria-hidden="true"><span class="sr">Открыть Hertz Studio</span></button>
-    </article>
-
-    <article class="case winteri" id="winteri" data-name="Winteri Squeeze" data-url="https://winteri9.github.io/winteri-squeeze/" aria-labelledby="title-winteri">
-      <div class="feature" aria-hidden="true"><div class="balms">
-          <div class="tubes"><img class="tube peach" src="art/tube-peach.webp" alt=""><img class="tube raspberry" src="art/tube-raspberry.webp" alt=""><img class="tube cocoa" src="art/tube-cocoa.webp" alt=""></div>
-          <canvas hidden></canvas></div></div>
-      <div class="caption">
-        <p class="case-kind"><span class="mono">02</span><i></i>Коллекция тинтов</p>
-        <h2 id="title-winteri"><span><b>Winteri</b></span> <span><b>Squeeze</b></span></h2>
-        <div class="info">
-          <p class="desc"><span class="premise" data-gesture="Потяните тюбики вбок или нажмите на&nbsp;цвет. Выбранный оттенок появится на&nbsp;витрине магазина.">Три оттенка тинта. Выберите цвет, и&nbsp;на&nbsp;витрине магазина появится нужный тюбик.</span><span class="detail" aria-hidden="true">Ваш оттенок уже на&nbsp;витрине. Добавьте его в&nbsp;корзину и&nbsp;посмотрите, как меняется сумма заказа.</span></p>
-          <div class="palette" role="group" aria-label="Оттенок тинта"><button type="button" class="tint" aria-pressed="true" aria-label="Cacao" data-tone="cocoa" style="--tone:#91472d"><i></i></button>
-<button type="button" class="tint" aria-pressed="false" aria-label="Pêche" data-tone="peach" style="--tone:#e8a885"><i></i></button>
-<button type="button" class="tint" aria-pressed="false" aria-label="Framboise" data-tone="raspberry" style="--tone:#b91940"><i></i></button>
-<span aria-live="polite">Cacao</span></div>
-        </div>
-        <div class="links">
-          <button class="view" type="button" data-demo="winteri" aria-label="Открыть демо Winteri Squeeze" aria-haspopup="dialog"><span>Открыть демо</span><svg class="icon" aria-hidden="true"><use href="#expand"/></svg></button>
-          <button type="button" class="jump line-link" data-demo="winteri" data-seek="shop" aria-haspopup="dialog">Собрать набор <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
-          <a class="original" href="https://winteri9.github.io/winteri-squeeze/" target="_blank" rel="noopener noreferrer" hidden>Оригинал сайта <svg class="icon" aria-hidden="true"><use href="#ne"/></svg></a>
-        </div>
-      </div>
-      <button class="preview-target" type="button" data-demo="winteri" tabindex="-1" aria-hidden="true"><span class="sr">Открыть Winteri Squeeze</span></button>
-    </article>
-
-    <article class="case headphones" id="headphones" data-name="3D Headphones" data-url="https://winteri9.github.io/3d-headphones-demo/" aria-labelledby="title-headphones">
-      <div class="feature" aria-hidden="true"><div class="sound"><img loading="lazy" decoding="async" data-finish="spacegray" class="finish" src="art/spacegray.webp" alt="" draggable="false" hidden><img loading="lazy" decoding="async" data-finish="pink" class="finish" src="art/pink.webp" alt="" draggable="false" hidden><img loading="lazy" decoding="async" data-finish="skyblue" class="finish" src="art/skyblue.webp" alt="" draggable="false" hidden><img class="device" decoding="async" fetchpriority="low" src="art/headset.webp" alt="" draggable="false"></div></div>
-      <div class="caption">
-        <p class="case-kind"><span class="mono">03</span><i></i>Страница продукта</p>
-        <h2 id="title-headphones"><span><b>3D</b></span> <span><b>Headphones</b></span></h2>
-        <div class="info">
-          <p class="desc"><span class="premise" data-gesture="От плетения оголовья до&nbsp;бликов на&nbsp;алюминии. Поверните наушники и&nbsp;сравните четыре цвета корпуса.">От плетения оголовья до&nbsp;бликов на&nbsp;алюминии. Сравните четыре цвета наушников.</span><span class="detail" aria-hidden="true" data-static="Изучите устройство наушников и&nbsp;сравните все четыре цвета в&nbsp;разделе с&nbsp;оттенками.">Откройте демо и&nbsp;прокрутите страницу. Камера покажет крупным планом чашки и&nbsp;сетчатую дужку.</span></p>
-          <div class="palette" role="group" aria-label="Цвет корпуса"><button type="button" class="tint" aria-pressed="true" aria-label="Silver" data-tone="silver" style="--tone:#c7cbd0"><i></i></button>
-<button type="button" class="tint" aria-pressed="false" aria-label="Space Gray" data-tone="spacegray" style="--tone:#414449"><i></i></button>
-<button type="button" class="tint" aria-pressed="false" aria-label="Sky Blue" data-tone="skyblue" style="--tone:#92bddc"><i></i></button>
-<button type="button" class="tint" aria-pressed="false" aria-label="Pink" data-tone="pink" style="--tone:#e9b5bc"><i></i></button>
-<span aria-live="polite">Silver</span></div>
-        </div>
-        <div class="links">
-          <button class="view" type="button" data-demo="headphones" aria-label="Открыть демо 3D Headphones" aria-haspopup="dialog"><span>Открыть демо</span><svg class="icon" aria-hidden="true"><use href="#expand"/></svg></button>
-          <button type="button" class="jump line-link" data-demo="headphones" data-seek="colors" aria-haspopup="dialog">Сравнить цвета <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
-          <a class="original" href="https://winteri9.github.io/3d-headphones-demo/" target="_blank" rel="noopener noreferrer" hidden>Оригинал сайта <svg class="icon" aria-hidden="true"><use href="#ne"/></svg></a>
-        </div>
-      </div>
-      <button class="preview-target" type="button" data-demo="headphones" tabindex="-1" aria-hidden="true"><span class="sr">Открыть 3D Headphones</span></button>
-    </article>
-
-    <article class="case aura" id="aura" data-name="Aura Estate" data-url="https://winteri9.github.io/aura-estate/" aria-labelledby="title-aura">
-      <div class="feature" aria-hidden="true"><div class="model"><div class="drawing"><svg class="plan__svg" viewBox="30 20 580 700" aria-label="План пентхауса на Пречистенке, 218 квадратных метров, четыре комнаты и терраса"> <g class="plan__rings"> <circle cx="320" cy="360" r="250"/> <circle cx="320" cy="360" r="185"/> <circle cx="320" cy="360" r="120"/> </g> <g class="plan__dim-line"> <path d="M90 52h460M90 45v14M550 45v14"/> <path d="M56 90v520M49 90h14M49 610h14"/> </g> <text class="plan__dim" x="320" y="39" text-anchor="middle">12,4 М</text> <text class="plan__dim" x="40" y="350" text-anchor="middle" transform="rotate(-90 40 350)">9,8 М</text> <g class="plan__walls"> <path d="M90 90H550V610H260M200 610H90V90"/> <path d="M350 90V470M350 510V610"/> <path d="M90 310H180M220 310H350"/> <path d="M350 390H380M420 390H550"/> <path d="M450 390V470M450 510V610"/> </g> <g class="plan__furn"> <path d="M90 124H350M90 90V124"/> <rect x="150" y="210" width="110" height="44"/> <rect x="110" y="470" width="130" height="52"/> <path d="M110 496h130"/> <rect x="160" y="545" width="60" height="30"/> <rect x="390" y="110" width="130" height="190"/> <path d="M390 150h130"/> <rect x="358" y="110" width="24" height="34"/> <rect x="528" y="110" width="22" height="34"/> <rect x="458" y="404" width="82" height="46"/> <rect x="458" y="462" width="40" height="26"/> </g> <g class="plan__labels"> <text class="plan__label" x="220" y="176" text-anchor="middle">Кухня</text> <text class="plan__area" x="220" y="190" text-anchor="middle">24 м²</text> <text class="plan__label" x="220" y="340" text-anchor="middle">Гостиная</text> <text class="plan__area" x="220" y="354" text-anchor="middle">62 м²</text> <text class="plan__label" x="450" y="332" text-anchor="middle">Спальня</text> <text class="plan__area" x="450" y="346" text-anchor="middle">54 м²</text> <text class="plan__label" x="400" y="560" text-anchor="middle">Холл</text> <text class="plan__area" x="400" y="574" text-anchor="middle">22 м²</text> <text class="plan__label" x="500" y="580" text-anchor="middle">Ванная</text> <text class="plan__area" x="500" y="594" text-anchor="middle">14 м²</text> <text class="plan__label" x="320" y="652" text-anchor="middle">Терраса</text> <text class="plan__area" x="320" y="666" text-anchor="middle">42 м²</text> </g> <g class="plan__terrace"> <path d="M90 610H550V690H90Z"/> </g> <g class="plan__mark"> <circle cx="200" cy="420" r="10"/> <circle cx="200" cy="420" r="3.5"/> <text class="plan__mark-text" x="216" y="423">ВЫБОР AURA · 07</text> </g> </svg></div><canvas hidden></canvas></div></div>
-      <div class="caption">
-        <p class="case-kind"><span class="mono">04</span><i></i>Недвижимость в Москве</p>
-        <h2 id="title-aura"><span><b>Aura</b></span> <span><b>Estate</b></span></h2>
-        <div class="info">
-          <p class="desc"><span class="premise" data-gesture="Пентхаус на&nbsp;Пречистенке в&nbsp;разрезе. Поверните макет и&nbsp;найдите террасу площадью 42&nbsp;м².">Пентхаус на&nbsp;Пречистенке в&nbsp;разрезе. Рассмотрите планировку и&nbsp;найдите террасу площадью 42&nbsp;м².</span><span class="detail" aria-hidden="true">Сверьте макет с&nbsp;планом квартиры и&nbsp;попробуйте подобрать жильё. Заявки из&nbsp;демо не&nbsp;отправляются.</span></p>
-          
-        </div>
-        <div class="links">
-          <button class="view" type="button" data-demo="aura" aria-label="Открыть демо Aura Estate" aria-haspopup="dialog"><span>Открыть демо</span><svg class="icon" aria-hidden="true"><use href="#expand"/></svg></button>
-          <button type="button" class="jump line-link" data-demo="aura" data-seek="request" aria-haspopup="dialog">К&nbsp;подбору жилья <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
-          <a class="original" href="https://winteri9.github.io/aura-estate/" target="_blank" rel="noopener noreferrer" hidden>Оригинал сайта <svg class="icon" aria-hidden="true"><use href="#ne"/></svg></a>
-        </div>
-      </div>
-      <button class="preview-target" type="button" data-demo="aura" tabindex="-1" aria-hidden="true"><span class="sr">Открыть Aura Estate</span></button>
-    </article>
-
-    <article class="case crema" id="crema" data-name="Крема Сервис" data-url="https://winteri9.github.io/crema-service/" aria-labelledby="title-crema">
-      <div class="feature" aria-hidden="true"><div class="coffee"><img class="device" decoding="async" fetchpriority="low" src="art/machine.webp" alt="" draggable="false"></div></div>
-      <div class="caption">
-        <p class="case-kind"><span class="mono">05</span><i></i>Ремонт кофемашин</p>
-        <h2 id="title-crema"><span><b>Крема</b></span> <span><b>Сервис</b></span></h2>
-        <div class="info">
-          <p class="desc"><span class="premise" data-gesture="Загляните внутрь кофемашины. Потяните корпус в&nbsp;сторону, чтобы раздвинуть детали.">Что скрывается под корпусом кофемашины? На&nbsp;примере этой модели сервис показывает, как проходит ремонт.</span><span class="detail" aria-hidden="true" data-static="Посмотрите, как устроена кофемашина. Для интерактивной диагностики понадобится WebGL&nbsp;2.">Запустите диагностику. Когда найдёте неисправность, нажмите «Починить», чтобы собрать кофемашину.</span></p>
-          
-        </div>
-        <div class="links">
-          <button class="view" type="button" data-demo="crema" aria-label="Открыть демо Крема Сервис" aria-haspopup="dialog"><span>Открыть демо</span><svg class="icon" aria-hidden="true"><use href="#expand"/></svg></button>
-          <button type="button" class="jump line-link" data-demo="crema" data-seek="anatomy" aria-haspopup="dialog">К диагностике <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
-          <a class="original" href="https://winteri9.github.io/crema-service/" target="_blank" rel="noopener noreferrer" hidden>Оригинал сайта <svg class="icon" aria-hidden="true"><use href="#ne"/></svg></a>
-        </div>
-      </div>
-      <button class="preview-target" type="button" data-demo="crema" tabindex="-1" aria-hidden="true"><span class="sr">Открыть Крема Сервис</span></button>
-    </article>
-
-    <section class="outro" id="about" aria-labelledby="person">
-      <div class="outro-copy">
-        <p class="case-kind">Об авторе<i></i>VOIDCODE</p>
-        <h2 id="person">Ильяс <br>Шакиров</h2>
-        <p class="desc">Работаю под именем VOIDCODE. Беру на&nbsp;себя дизайн и&nbsp;разработку от&nbsp;первого макета до&nbsp;запуска.</p>
-        <a class="write" href="https://t.me/winteri9" target="_blank" rel="noopener noreferrer">Обсудить проект <svg class="icon" aria-hidden="true"><use href="#ne"/></svg></a>
-        <div class="other-links">
-          <a class="line-link" href="https://github.com/winteri9" rel="noopener noreferrer" target="_blank">GitHub <svg class="icon" aria-hidden="true"><use href="#ne"/></svg></a>
-          <a class="line-link" href="https://t.me/VoidCodeHelperBot" rel="noopener noreferrer" target="_blank">Бот VOIDCODE <svg class="icon" aria-hidden="true"><use href="#ne"/></svg></a>
-        </div>
-      </div>
-      <a class="signature" href="https://t.me/winteri9" target="_blank" rel="noopener noreferrer" aria-label="Telegram @winteri9">
-        <span class="monolith" aria-hidden="true"><svg viewBox="0 0 58 48"><use href="#mark"/></svg></span>
-        <span>@winteri9</span>
+    <header id="head">
+      <a class="brand" href="#void" aria-label="VOIDCODE, в начало">
+        <svg class="logo" aria-hidden="true"><use href="#logo"/></svg>
+        <span>VOIDCODE<span class="suffix">.PRO</span></span>
       </a>
-    </section>
-  </main>
-  <nav class="hud" aria-label="Переход между работами">
-    
-    <button type="button" id="next" hidden>Далее <span></span><svg class="icon" aria-hidden="true"><use href="#down"/></svg></button>
-    <a href="#home" id="rewind" hidden>В начало <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
-    <div class="position">
-      <span class="counter mono" aria-hidden="true"><b id="current">00</b><span>/</span>05</span>
-      <label class="ruler"><span class="sr">Позиция в портфолио</span><span class="ticks" aria-hidden="true"></span>
-        <input id="scrub" type="range" value="0" min="0" max="10000" step="1" aria-valuetext="Вступление">
-      </label>
-    </div>
-  </nav>
-  <dialog id="index-dialog" aria-labelledby="index-title">
-    <div class="drawer">
-      <div class="dialog-head">
-        <h2 id="index-title">Работы <sup>05</sup></h2>
-        <button type="button" class="close" aria-label="Закрыть список"><svg class="icon" aria-hidden="true"><use href="#cross"/></svg></button>
+      <div class="utility">
+        <button id="sonic" class="tool" aria-label="Включить звук" aria-pressed="false" title="Включить звук">
+          <span class="meter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+        </button>
+        <button id="motion" class="tool" aria-label="Остановить движение" aria-pressed="false" title="Остановить движение"><span></span></button>
       </div>
-      <div class="index-body">
-        <nav class="rows" aria-label="Выбрать проект">
-            <div class="row" data-work="hertz">
-              <a href="#hertz"><span class="mono">01</span><span>Hertz Studio</span><small>Студия звукозаписи</small></a>
-              <button type="button" data-demo="hertz" aria-label="Открыть демо Hertz Studio" aria-haspopup="dialog"><svg class="icon" aria-hidden="true"><use href="#expand"/></svg></button>
-            </div>
-            <div class="row" data-work="winteri">
-              <a href="#winteri"><span class="mono">02</span><span>Winteri Squeeze</span><small>Коллекция тинтов</small></a>
-              <button type="button" data-demo="winteri" aria-label="Открыть демо Winteri Squeeze" aria-haspopup="dialog"><svg class="icon" aria-hidden="true"><use href="#expand"/></svg></button>
-            </div>
-            <div class="row" data-work="headphones">
-              <a href="#headphones"><span class="mono">03</span><span>3D Headphones</span><small>Страница продукта</small></a>
-              <button type="button" data-demo="headphones" aria-label="Открыть демо 3D Headphones" aria-haspopup="dialog"><svg class="icon" aria-hidden="true"><use href="#expand"/></svg></button>
-            </div>
-            <div class="row" data-work="aura">
-              <a href="#aura"><span class="mono">04</span><span>Aura Estate</span><small>Недвижимость в Москве</small></a>
-              <button type="button" data-demo="aura" aria-label="Открыть демо Aura Estate" aria-haspopup="dialog"><svg class="icon" aria-hidden="true"><use href="#expand"/></svg></button>
-            </div>
-            <div class="row" data-work="crema">
-              <a href="#crema"><span class="mono">05</span><span>Крема Сервис</span><small>Ремонт кофемашин</small></a>
-              <button type="button" data-demo="crema" aria-label="Открыть демо Крема Сервис" aria-haspopup="dialog"><svg class="icon" aria-hidden="true"><use href="#expand"/></svg></button>
-            </div>
-        </nav>
-        <div class="index-photo" aria-hidden="true">
-          <img loading="lazy" decoding="async" src="art/hertz-pc.webp" alt="" data-thumb="hertz"><img loading="lazy" decoding="async" src="art/winteri-pc.webp" alt="" data-thumb="winteri"><img loading="lazy" decoding="async" src="art/headphones-pc.webp" alt="" data-thumb="headphones"><img loading="lazy" decoding="async" src="art/aura-pc.webp" alt="" data-thumb="aura"><img loading="lazy" decoding="async" src="art/crema-pc.webp" alt="" data-thumb="crema">
+      <nav aria-label="Навигация по галерее">
+        <a class="line toplink" href="#author">Автор</a>
+        <button id="open-index" aria-haspopup="dialog" aria-controls="index"><svg class="grid" aria-hidden="true"><use href="#grid"/></svg><span>Все залы</span></button>
+      </nav>
+    </header>
+
+    <main id="exhibition" aria-label="Цифровая галерея" aria-describedby="navigation-keys">
+      <p class="sr" id="navigation-keys">Прокручивайте страницу или переходите между залами стрелками вверх и вниз. Home возвращает к началу, End открывает контакты.</p>
+      <p class="sr" id="object-keys">Стрелки влево и вправо меняют экспонат. Enter открывает демо.</p>
+      <section id="void" class="room lobby" aria-labelledby="tit-void" data-label="Вход">
+        <div class="billing">
+          <h1 aria-label="VOIDCODE" id="tit-void">
+            <svg class="word" viewBox="0 0 1110 104" preserveAspectRatio="none" fill="currentColor" fill-rule="evenodd" aria-hidden="true">
+              <g><path d="M0 2H41L76 74L111 2H151L98 102H53Z"/></g>
+              <g><path d="M223 0C274 0 298 18 298 52S274 104 223 104H218C168 104 144 86 144 52S168 0 218 0ZM219 27C193 27 182 34 182 52S193 77 219 77H223C249 77 260 70 260 52S249 27 223 27Z"/></g>
+              <g><path d="M308 2H345V102H308Z"/></g>
+              <g><path d="M359 2H433C485 2 506 18 506 52S485 102 433 102H359ZM396 29V75H432C457 75 468 69 468 52S457 29 432 29Z"/></g>
+              <g><path d="M659 44H621C619 32 608 27 586 27H583C560 27 551 34 551 52S560 77 583 77H586C608 77 619 72 621 60H659C657 91 635 104 586 104H583C536 104 513 86 513 52S536 0 583 0H586C635 0 657 13 659 44Z"/></g>
+              <g><path d="M744 0C795 0 819 18 819 52S795 104 744 104H739C689 104 665 86 665 52S689 0 739 0ZM740 27C714 27 703 34 703 52S714 77 740 77H744C770 77 781 70 781 52S770 27 744 27Z"/></g>
+              <g><path d="M829 2H903C955 2 976 18 976 52S955 102 903 102H829ZM866 29V75H902C927 75 938 69 938 52S927 29 902 29Z"/></g>
+              <g><path d="M986 2H1109V27H1022V40H1105V63H1022V77H1110V102H986Z"/></g>
+            </svg>
+          </h1>
+          <p class="edition" lang="en">Digital Gallery</p>
         </div>
+        <div class="totem" data-art="0" aria-hidden="true"></div>
+        <a id="begin" class="invitation" href="#hertz">
+          <span class="orb"><svg class="icon down" aria-hidden="true"><use href="#right"/></svg></span>
+          <span>Листайте</span>
+        </a>
+      </section>
+
+      <article id="hertz" class="room work" data-label="Hertz Studio" data-url="https://winteri9.github.io/hertz-studio/" aria-labelledby="tit-hertz">
+        <div class="billing">
+          <p class="kind"><span>01</span>Студия звукозаписи</p>
+          <h2 id="tit-hertz"><span>Hertz</span> <em>Studio</em></h2>
+        </div>
+        <button class="totem" data-art="1" data-demo="hertz" aria-haspopup="dialog" aria-label="Открыть демо Hertz Studio" aria-keyshortcuts="ArrowLeft ArrowRight" aria-describedby="hint-hertz object-keys"></button>
+        <div class="instrument">
+          <p id="hint-hertz" class="guide"><svg class="icon" aria-hidden="true"><use href="#move"/></svg><span>Крутите пластинку</span></p>
+        </div>
+        <div class="actions">
+          <button class="primary" data-demo="hertz" aria-haspopup="dialog">Открыть демо<svg class="icon" aria-hidden="true"><use href="#focus"/></svg></button>
+          <button class="link" data-demo="hertz" data-seek="pricing" aria-haspopup="dialog">Рассчитать сессию<svg class="icon" aria-hidden="true"><use href="#right"/></svg></button>
+        </div>
+      </article>
+
+      <article id="winteri" class="room work" data-label="Winteri Squeeze" data-url="https://winteri9.github.io/winteri-squeeze/" aria-labelledby="tit-winteri">
+        <div class="billing">
+          <p class="kind"><span>02</span>Коллекция тинтов</p>
+          <h2 id="tit-winteri"><span>Winteri</span> <em>Squeeze</em></h2>
+        </div>
+        <button class="totem" data-art="2" data-demo="winteri" aria-haspopup="dialog" aria-label="Открыть демо Winteri Squeeze" aria-keyshortcuts="ArrowLeft ArrowRight" aria-describedby="object-keys"></button>
+        <div class="instrument">
+          <div class="palette" role="group" aria-label="Оттенок тинта">
+            <button type="button" class="swatch" aria-label="Cacao" aria-pressed="false" data-tone="cocoa" style="--pigment:#7a311e"></button>
+            <button type="button" class="swatch" aria-label="Pêche" aria-pressed="false" data-tone="peach" style="--pigment:#ffc79f"></button>
+            <button type="button" class="swatch" aria-label="Framboise" aria-pressed="true" data-tone="raspberry" style="--pigment:#b70e35"></button>
+            <span aria-live="polite">Framboise</span>
+          </div>
+        </div>
+        <div class="actions">
+          <button class="primary" data-demo="winteri" aria-haspopup="dialog">Открыть демо<svg class="icon" aria-hidden="true"><use href="#focus"/></svg></button>
+          <button class="link" data-demo="winteri" data-seek="shop" aria-haspopup="dialog">Собрать набор<svg class="icon" aria-hidden="true"><use href="#right"/></svg></button>
+        </div>
+      </article>
+
+      <article id="headphones" class="room work" data-label="3D Headphones" data-url="https://winteri9.github.io/3d-headphones-demo/" aria-labelledby="tit-headphones">
+        <div class="billing">
+          <p class="kind"><span>03</span>Страница продукта</p>
+          <h2 id="tit-headphones"><em>3D</em> <span>Headphones</span></h2>
+        </div>
+        <button class="totem" data-art="3" data-demo="headphones" aria-haspopup="dialog" aria-label="Открыть демо 3D Headphones" aria-keyshortcuts="ArrowLeft ArrowRight" aria-describedby="object-keys"></button>
+        <div class="instrument">
+          <div class="palette" role="group" aria-label="Цвет наушников">
+            <button class="swatch" aria-label="Silver" aria-pressed="true" data-tone="silver" style="--pigment:#dce1e8"></button>
+            <button class="swatch" aria-label="Space Gray" aria-pressed="false" data-tone="spacegray" style="--pigment:#353b45"></button>
+            <button class="swatch" aria-label="Sky Blue" aria-pressed="false" data-tone="skyblue" style="--pigment:#96c9ea"></button>
+            <button class="swatch" aria-label="Pink" aria-pressed="false" data-tone="pink" style="--pigment:#f7b3b0"></button>
+            <span aria-live="polite">Silver</span>
+          </div>
+        </div>
+        <div class="actions">
+          <button class="primary" data-demo="headphones" aria-haspopup="dialog">Открыть демо<svg class="icon" aria-hidden="true"><use href="#focus"/></svg></button>
+          <button class="link" data-demo="headphones" data-seek="colors" aria-haspopup="dialog">Сравнить цвета<svg class="icon" aria-hidden="true"><use href="#right"/></svg></button>
+        </div>
+      </article>
+
+      <article id="aura" class="room work" data-label="Aura Estate" data-url="https://winteri9.github.io/aura-estate/" aria-labelledby="tit-aura">
+        <div class="billing">
+          <p class="kind"><span>04</span>Недвижимость в Москве</p>
+          <h2 id="tit-aura"><span>Aura</span> <em>Estate</em></h2>
+        </div>
+        <button class="totem" data-art="4" data-demo="aura" aria-haspopup="dialog" aria-label="Открыть демо Aura Estate" aria-keyshortcuts="ArrowLeft ArrowRight" aria-describedby="hint-aura object-keys"></button>
+        <div class="instrument"><p class="guide" id="hint-aura"><svg class="icon" aria-hidden="true"><use href="#move"/></svg><span>Поверните макет</span></p></div>
+        <div class="actions">
+          <button class="primary" data-demo="aura" aria-haspopup="dialog">Открыть демо<svg class="icon" aria-hidden="true"><use href="#focus"/></svg></button>
+          <button class="link" data-demo="aura" data-seek="request" aria-haspopup="dialog">Подобрать жильё<svg class="icon" aria-hidden="true"><use href="#right"/></svg></button>
+        </div>
+      </article>
+
+      <article id="crema" class="room work" data-label="Крема Сервис" data-url="https://winteri9.github.io/crema-service/" aria-labelledby="tit-crema">
+        <div class="billing">
+          <p class="kind"><span>05</span>Ремонт кофемашин</p>
+          <h2 id="tit-crema"><span>Крема</span> <em>Сервис</em></h2>
+        </div>
+        <button class="totem" data-art="5" data-demo="crema" aria-haspopup="dialog" aria-label="Открыть демо Крема Сервис" aria-keyshortcuts="ArrowLeft ArrowRight" aria-describedby="object-keys"></button>
+        <div class="instrument"><label class="anatomy"><span>Собрать</span><input id="separate" type="range" min="0" max="100" step="1" value="34" aria-label="Раздвинуть детали кофемашины"><span>Разобрать</span></label></div>
+        <div class="actions">
+          <button class="primary" data-demo="crema" aria-haspopup="dialog">Открыть демо<svg class="icon" aria-hidden="true"><use href="#focus"/></svg></button>
+          <button class="link" data-demo="crema" data-seek="anatomy" aria-haspopup="dialog">К диагностике<svg class="icon" aria-hidden="true"><use href="#right"/></svg></button>
+        </div>
+      </article>
+
+      <section id="author" class="room end" data-label="Автор" aria-labelledby="tit-author">
+        <div class="billing"><p class="kind">Автор галереи</p><h2 id="tit-author">Ильяс Шакиров</h2></div>
+        <div class="totem" data-art="6" aria-hidden="true"></div>
+        <div class="connect">
+          <p>Разрабатываю сайты, интерфейсы и&nbsp;Telegram-ботов. Веду проект от&nbsp;первого макета до&nbsp;запуска.</p>
+          <a class="primary" href="https://t.me/winteri9" target="_blank" rel="noopener noreferrer" aria-label="Написать Ильясу в Telegram, @winteri9">@winteri9<svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+          <div><a class="link" href="https://github.com/winteri9" target="_blank" rel="noopener noreferrer">GitHub<svg class="icon" aria-hidden="true"><use href="#out"/></svg></a><a class="link" href="https://t.me/VoidCodeHelperBot" target="_blank" rel="noopener noreferrer">Бот VOIDCODE<svg class="icon" aria-hidden="true"><use href="#out"/></svg></a></div>
+        </div>
+      </section>
+    </main>
+
+    <nav id="route" aria-label="Маршрут по залам">
+      <a class="byline" href="#author"><span>Ильяс Шакиров</span><span>Дизайн и разработка</span></a>
+      <div class="stops">
+        <a href="#void" aria-label="Вход"><span></span></a>
+        <a href="#hertz" aria-label="01 · Hertz Studio"><span></span></a>
+        <a href="#winteri" aria-label="02 · Winteri Squeeze"><span></span></a>
+        <a href="#headphones" aria-label="03 · 3D Headphones"><span></span></a>
+        <a href="#aura" aria-label="04 · Aura Estate"><span></span></a>
+        <a href="#crema" aria-label="05 · Крема Сервис"><span></span></a>
+        <a href="#author" aria-label="Автор и контакты"><span></span></a>
       </div>
-      <div class="drawer-foot">
-        <a href="#about" class="line-link">Обо мне и контакты <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
-        <motion-switch id="reduce">Движение</motion-switch>
+      <a href="#hertz" class="next"><span>Вперёд</span><svg class="icon down" aria-hidden="true"><use href="#right"/></svg></a>
+    </nav>
+    <p id="announcer" class="sr" role="status" aria-atomic="true"></p>
+    <div class="preview-only">
+      <p>Чтобы пройти выставку, откройте файл в&nbsp;браузере с&nbsp;JavaScript.</p>
+      <a href="#directory">Работы и контакты<svg class="icon down" aria-hidden="true"><use href="#right"/></svg></a>
+    </div>
+  </div>
+  <div class="rail" aria-hidden="true"></div>
+
+  <dialog id="index" aria-labelledby="index-title">
+    <div class="map">
+      <div class="map-top"><h2 id="index-title">Все залы</h2><button class="exit" id="close-index" autofocus aria-label="Закрыть список"><svg class="icon"><use href="#close"/></svg></button></div>
+      <div class="map-body">
+        <div class="map-art" aria-hidden="true"></div>
+        <nav class="list" aria-label="Залы и демо">
+          <div class="row"><a href="#hertz"><small>01</small>Hertz Studio</a><button data-demo="hertz" aria-label="Открыть демо Hertz Studio" aria-haspopup="dialog"><svg class="icon"><use href="#focus"/></svg></button></div>
+          <div class="row"><a href="#winteri"><small>02</small>Winteri Squeeze</a><button data-demo="winteri" aria-label="Открыть демо Winteri Squeeze" aria-haspopup="dialog"><svg class="icon"><use href="#focus"/></svg></button></div>
+          <div class="row"><a href="#headphones"><small>03</small>3D Headphones</a><button data-demo="headphones" aria-label="Открыть демо 3D Headphones" aria-haspopup="dialog"><svg class="icon"><use href="#focus"/></svg></button></div>
+          <div class="row"><a href="#aura"><small>04</small>Aura Estate</a><button data-demo="aura" aria-label="Открыть демо Aura Estate" aria-haspopup="dialog"><svg class="icon"><use href="#focus"/></svg></button></div>
+          <div class="row"><a href="#crema"><small>05</small>Крема Сервис</a><button data-demo="crema" aria-label="Открыть демо Крема Сервис" aria-haspopup="dialog"><svg class="icon"><use href="#focus"/></svg></button></div>
+        </nav>
       </div>
+      <div class="map-foot"><a class="link" href="#void">В начало<svg class="icon up" aria-hidden="true"><use href="#right"/></svg></a><a class="link" href="#author">Автор и контакты<svg class="icon"><use href="#right"/></svg></a></div>
     </div>
   </dialog>
-  <dialog id="project-dialog" aria-labelledby="viewer-name" aria-describedby="viewer-desc">
-    <p class="sr" id="viewer-desc">Локальное демо без отправки заявок. Нажмите Escape или «Закрыть», чтобы вернуться в портфолио.</p>
-    <div class="viewer-bar">
-      <button type="button" class="close" aria-label="Закрыть демо" autofocus><svg class="icon" aria-hidden="true"><use href="#cross"/></svg><span>Закрыть</span></button>
-      <div class="viewer-title"><h2 id="viewer-name">Проект</h2><span>Демо</span></div>
-      <a id="external" rel="noopener noreferrer" target="_blank" aria-label="Оригинал в новой вкладке">Оригинал <svg class="icon" aria-hidden="true"><use href="#ne"/></svg></a>
+  <dialog id="viewer" aria-labelledby="view-title" aria-describedby="view-info">
+    <p id="view-info" class="sr">Локальная версия. Заявки не отправляются. Нажмите Escape или кнопку «В галерею», чтобы вернуться.</p>
+    <div class="bar">
+      <button id="leave" autofocus><svg class="icon" aria-hidden="true"><use href="#back"/></svg>В галерею</button>
+      <h2 id="view-title"></h2>
+      <a id="site" rel="noreferrer noopener" target="_blank" aria-label="Открыть оригинал в новой вкладке">Оригинал<svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
     </div>
-    <div class="portal">
-      <div class="load" role="status"><span class="spin" aria-hidden="true"></span><span id="load-message">Открываю демо…</span>
-        <a id="backup" rel="noopener noreferrer" target="_blank" hidden>Открыть оригинал</a>
-      </div>
+    <div id="screens">
+      <div id="waiting" role="status"><span>Открываю демо…</span><a id="backup" class="link" rel="noreferrer noopener" target="_blank" hidden>Открыть оригинал <svg class="icon"><use href="#out"/></svg></a></div>
     </div>
-    <div class="notice" role="status" hidden><span></span><a target="_blank" rel="noopener noreferrer" hidden>Открыть</a><button type="button" aria-label="Скрыть подсказку"><svg class="icon" aria-hidden="true"><use href="#cross"/></svg></button></div>
+    <div class="toast" hidden><span role="status"></span><a class="link" hidden target="_blank" rel="noreferrer noopener">Открыть</a><button aria-label="Скрыть подсказку"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button></div>
   </dialog>
-  <noscript><style>.hud,.index-open,.links button,.preview-target,.palette{display:none!important}.original{display:inline-flex!important}</style></noscript>
-  <!-- bundled-projects -->
-  <script src="motion-switch.js"></script>
-  <script src="graphics.js"></script>
-  <script src="rotor.js"></script>
-  <script src="studio.js"></script>
-  <script src="plan.js"></script>
-  <script src="tubes.js"></script>
-  <script src="mark.js"></script>
-  <script src="objects.js"></script>
-  <script src="manipulation.js"></script>
-  <script src="motion.js"></script>
-  <script src="viewer.js"></script>
-  <!-- inline-geometry -->
+  <nav id="directory" aria-label="Сайты и контакты">
+    <h2>Работы</h2>
+    <a href="https://winteri9.github.io/hertz-studio/">Hertz Studio</a>
+    <a href="https://winteri9.github.io/winteri-squeeze/">Winteri Squeeze</a>
+    <a href="https://winteri9.github.io/3d-headphones-demo/">3D Headphones</a>
+    <a href="https://winteri9.github.io/aura-estate/">Aura Estate</a>
+    <a href="https://winteri9.github.io/crema-service/">Крема Сервис</a>
+    <h2>Связаться</h2>
+    <a href="https://t.me/winteri9">Ильяс Шакиров · Telegram</a>
+    <a href="https://github.com/winteri9">GitHub</a>
+    <a href="https://t.me/VoidCodeHelperBot">Бот VOIDCODE</a>
+  </nav>
+  <!-- gallery-data -->
+  <script src="engine/core.js"></script>
+  <script src="engine/prism.js"></script>
+  <script src="engine/lens.js"></script>
+  <script src="engine/rooms.js"></script>
+  <script src="engine/record.js"></script>
+  <script src="engine/products.js"></script>
+  <script src="engine/gallery.js"></script>
+  <script src="engine/sound.js"></script>
+  <script src="engine/viewer.js"></script>
+  <script src="engine/show.js"></script>
 </body>
 </html>

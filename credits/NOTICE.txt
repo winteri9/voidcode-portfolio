@@ -1,0 +1,23 @@
+VOIDCODE.pro — Digital Gallery
+Ильяс Шакиров · https://github.com/winteri9
+
+Все пять работ представляют демонстрационные проекты VOIDCODE.
+Модель наушников в этой сборке создана для демонстрации параметрически.
+AirPods Max — товарный знак Apple Inc. Концепт не связан с Apple.
+Модель кофемашины и карта студийного освещения созданы в Blender
+для «Крема Сервис». Пейзажи и поверхность воды построены процедурно.
+Атмосферный звук создан для Digital Gallery с помощью Sound.
+
+Three.js — MIT, см. three.txt.
+GSAP и ScrollTrigger © GreenSock — https://gsap.com/standard-license/
+Шрифты распространяются по SIL Open Font License 1.1.
+Тексты лицензий и сведения об авторах находятся в этом каталоге.
+
+Фотографии HERTZ Studio — Unsplash, https://unsplash.com/license
+Полные сведения о снимках и ссылки на авторов приведены в hertz-photos.json.
+dlxmedia.hu https://unsplash.com/@dlxmedia https://unsplash.com/photos/a-close-up-view-of-a-sound-mixing-console-btwOcuJhkJI
+MiguelPhoto https://unsplash.com/@miguelphoto https://unsplash.com/photos/a-sound-mixing-console-in-a-recording-studio-HLscdknwWtg
+Vidak https://unsplash.com/@vidak https://unsplash.com/photos/a-studio-microphone-on-a-stand-with-pop-filter-KiqrvOpdv0I
+@felirbe https://unsplash.com/@felirbe https://unsplash.com/photos/gold-condenser-microphone-on-black-stand-0JAMafKZbjs
+lesha tuman https://unsplash.com/@leshatuman https://unsplash.com/photos/a-record-player-spinning-a-vinyl-record-with-warm-lighting-TcBwceBVkSU
+Universtock https://unsplash.com/@universtock https://unsplash.com/photos/abstract-green-and-black-wavy-pattern-67MZvjm9eQ4
